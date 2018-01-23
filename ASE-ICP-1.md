@@ -16,30 +16,40 @@ Git hub :
  ![](https://github.com/sravyapara/asecs555/blob/master/github_image.PNG)
 
 Git shell : 
+
 ![](https://github.com/sravyapara/asecs555/blob/master/gitshell.PNG)
 
 zen hub : ![](https://github.com/sravyapara/asecs555/blob/master/zenhub_1.PNG)
 
 Creately: Log in page
+
 ![](https://github.com/sravyapara/asecs555/blob/master/creately_login.PNG)
 
 Using the creately :
+
 ![](https://github.com/sravyapara/asecs555/blob/master/creately_1.PNG)
 
-web storm:![](https://github.com/sravyapara/asecs555/blob/master/webstorm.png)
+web storm:
+
+![](https://github.com/sravyapara/asecs555/blob/master/webstorm.png)
 
 Android studio:
+
 ![](https://github.com/sravyapara/asecs555/blob/master/android_studio.png)
 
 Brackets:
+
 ![](https://github.com/sravyapara/asecs555/blob/master/brackets_installation.png)
 
 Brackets extensions:
+
 ![](https://github.com/sravyapara/asecs555/blob/master/brackets_plugins.png)
 
 Ionic:
+
 ![](https://github.com/sravyapara/asecs555/blob/master/ionic_1.PNG)
 
  Node, NPM : 
+
 ![](https://github.com/sravyapara/asecs555/blob/master/node_1.PNG)
 
