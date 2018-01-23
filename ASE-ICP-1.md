@@ -1,9 +1,13 @@
 ASE- In class programming 1
 
 NAME: Sravya Para
+
 Mail id: spfng@umkc.edu
+
 Class ID: 25
+
 Technical Partner: Karamala Naga Venkata Sai Indra Kumar
+
 Class ID: 10
 
 This wiki page shows the installation images of all the softwares
