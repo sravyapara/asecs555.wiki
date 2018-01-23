@@ -9,6 +9,7 @@ Class ID: 25
 Technical Partner: Karamala Naga Venkata Sai Indra Kumar
 
 Class ID: 10
+partner's wiki page: https://github.com/Saikumar5679/ICP-1/wiki
 
 This wiki page shows the images of all the software's installed in class:
 
