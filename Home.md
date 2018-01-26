@@ -1,1 +1,16 @@
-Welcome to the asecs555 wiki!
+ASE ICP-2 : Displaying Weather details
+
+ Output is displayed using basic html and Angular JS
+
+![](https://github.com/sravyapara/asecs555/blob/master/ouput.PNG)
+
+Basic HTML is been used for creating the output page which includes the state , city name and a button click
+
+![](https://github.com/sravyapara/asecs555/blob/master/html_snippet.PNG)
+
+Script is written in Angular JS  and the weather details are binded on to output screen
+
+![](https://github.com/sravyapara/asecs555/blob/master/script.PNG)
+
+
+
