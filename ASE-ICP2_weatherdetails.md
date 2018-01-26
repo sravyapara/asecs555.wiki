@@ -1,5 +1,6 @@
 ASE ICP-2 : Displaying Weather details
 
+
  Output is displayed using basic html and Angular JS
 ____________________________________________________________
 ![](https://github.com/sravyapara/asecs555/blob/master/ouput.PNG)
@@ -12,4 +13,4 @@ Script is written in Angular JS  and the weather details are binded on to output
 
 ![](https://github.com/sravyapara/asecs555/blob/master/script.PNG)
 
-
+Technical Patner's wiki link : https://github.com/Saikumar5679/ICP-2/wiki
