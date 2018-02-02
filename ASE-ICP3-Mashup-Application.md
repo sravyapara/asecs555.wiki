@@ -5,6 +5,7 @@ Partners's wiki id :
 1.Create your own necessary keys (Edamam and IBM Watson text to speech API’s) to complete assignment 
 
 Keys are been generated in both API's.
+
 ![](https://github.com/sravyapara/asecs555/blob/master/icp3/Documentation/edamam.PNG)
 -------------------------------------------------------
 ![](https://github.com/sravyapara/asecs555/blob/master/icp3/Documentation/watson.PNG)
