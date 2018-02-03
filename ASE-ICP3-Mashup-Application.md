@@ -8,7 +8,7 @@ Name: Karamala,Naga Venkata Sai Indra Kumar
 
 Class id : 10
 
-Partners's wiki id :
+Partners's wiki id :https://github.com/Saikumar5679/ICP-3/wiki
 
 
 1.Create your own necessary keys (Edamam and IBM Watson text to speech API’s) to complete assignment 
