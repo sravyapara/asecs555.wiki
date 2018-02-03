@@ -4,11 +4,12 @@ Name: Sravya Para
 
 Class id:25
 
-Partners's wiki id :
+Name: Karamala,Naga Venkata Sai Indra Kumar
 
 Class id : 10
 
-Name: Sai Kumar
+Partners's wiki id :
+
 
 1.Create your own necessary keys (Edamam and IBM Watson text to speech API’s) to complete assignment 
 
