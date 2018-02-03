@@ -1,6 +1,14 @@
 This page contains the details of ASE ICP-3
 
+Name: Sravya Para
+
+Class id:25
+
 Partners's wiki id :
+
+Class id : 10
+
+Name: Sai Kumar
 
 1.Create your own necessary keys (Edamam and IBM Watson text to speech API’s) to complete assignment 
 
@@ -13,7 +21,7 @@ Keys are been generated in both API's.
 2.Make a Mashup application using *url-1 to display following info:Calories and Total Weight
 3 .And also use Watson Text to speech api using url-2 to speak out the searched keyword.
 
-A mashup application is made suing the given URL's and information about calories and total weight is displayed. Using watson text to speech API the searched word is spelled. A bit of J-query is used along with angular-js. Html and CSS is used for constructing the web page.
+A mashup application is made using the given URL's and information about calories and total weight is displayed. Using watson text to speech API the searched word is spelled. A bit of J-query is used along with angular-js. Html and CSS is used for constructing the web page.
 
 ![](https://github.com/sravyapara/asecs555/blob/master/icp3/Documentation/code_snippet.PNG)
 
