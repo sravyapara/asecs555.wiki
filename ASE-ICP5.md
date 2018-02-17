@@ -3,7 +3,7 @@ ASE-ICP 5
 Team :4-1
 Name: Sravya Para , Class ID:25
 
-Partner's wiki link:
+Partner's wiki link: https://github.com/Saikumar5679/ICP-5/wiki
 
 Name: Karamala Sai Kumar, Class ID:10
 
