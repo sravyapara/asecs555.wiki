@@ -2,6 +2,8 @@ Partner's wiki:
 
 1.Login Page with [ username, password] fields and [login] button.
 
+Log in button and also register button as a part of home page
+
 ![](https://github.com/sravyapara/asecs555/blob/master/icp6/Documentation/home.PNG)
 
 ![](https://github.com/sravyapara/asecs555/blob/master/icp6/Documentation/home_code_snippet.PNG)
