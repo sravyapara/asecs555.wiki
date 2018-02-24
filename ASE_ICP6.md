@@ -12,6 +12,10 @@ Register page:
 
 ![](https://github.com/sravyapara/asecs555/blob/master/icp6/Documentation/register_code_snip.PNG)
 
+Register succesfull:
+
 ![](https://github.com/sravyapara/asecs555/blob/master/icp6/Documentation/register.PNG)
+
+Log in succesfull:
 
 ![](https://github.com/sravyapara/asecs555/blob/master/icp6/Documentation/login.PNG)
