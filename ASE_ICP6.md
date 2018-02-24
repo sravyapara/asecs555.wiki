@@ -1,4 +1,6 @@
-Partner's wiki:
+Team id: 4-1
+
+Partner's wiki: https://github.com/Saikumar5679/ICP-6/wiki
 
 1.Login Page with [ username, password] fields and [login] button.
 
