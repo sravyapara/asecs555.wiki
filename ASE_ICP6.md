@@ -14,8 +14,12 @@ Register page:
 
 Register succesfull:
 
+A success pop up shows up if the registration is successful. 
+
 ![](https://github.com/sravyapara/asecs555/blob/master/icp6/Documentation/register.PNG)
 
 Log in succesfull:
+
+A success pop up shows up if the log in is successful.
 
 ![](https://github.com/sravyapara/asecs555/blob/master/icp6/Documentation/login.PNG)
