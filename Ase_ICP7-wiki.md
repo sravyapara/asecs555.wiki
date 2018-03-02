@@ -42,7 +42,13 @@ output:
 
 ![](https://github.com/sravyapara/asecs555/blob/master/ICP7/Documentation/phone_output.jpg)
 
+captured images in the mobile:
+
 ![](https://github.com/sravyapara/asecs555/blob/master/ICP7/Documentation/captured_images.jpg)
+
+images saved in the firebase : 
+
+![](https://github.com/sravyapara/asecs555/blob/master/ICP7/Documentation/database.PNG)
 
 
 
