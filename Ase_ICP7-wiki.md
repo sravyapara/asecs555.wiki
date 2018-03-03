@@ -1,6 +1,6 @@
 ICP-7
 
-Patner's wiki link : 
+Patner's wiki link : https://github.com/Saikumar5679/ICP-7/wiki
 
 1. Create your own firebase account enable authentication using email and password.
 
