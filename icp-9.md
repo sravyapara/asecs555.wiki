@@ -15,6 +15,7 @@ Give the database url in the Mongoconnection.js file:
 
 https://github.com/sravyapara/asecs555/blob/master/icp9/Documentation/sravya_2.PNG
 
+
 Inserting data:
 
 ![](https://github.com/sravyapara/asecs555/blob/master/icp9/Documentation/sravya1.PNG)
