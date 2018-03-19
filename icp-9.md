@@ -1,3 +1,6 @@
+
+partner's wiki link : https://github.com/Saikumar5679/icp-9/wiki
+
 objectives:
 1.Create a new collection (database table) in your Mlab account and add a user
 2.Create a document and insert in to the databaseThe document should have fields as User ID, First Name, Last Name, ### Mobile Number and City
