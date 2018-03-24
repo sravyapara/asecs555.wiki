@@ -1,0 +1,1 @@
+patner's wiki link : https://github.com/Saikumar5679/ICP10/wiki
